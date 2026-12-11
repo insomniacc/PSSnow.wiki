@@ -1,0 +1,695 @@
+## SYNOPSIS
+Creates a sc_task record in SNOW
+
+## SYNTAX
+
+```
+New-SNOWSCTask [[-request_item] <String>] [[-active] <Boolean>] [[-activity_due] <String>]
+ [[-additional_assignee_list] <String>] [[-approval] <String>] [[-approval_set] <String>]
+ [[-assigned_to] <String>] [[-assignment_group] <String>] [[-business_service] <String>] [[-cmdb_ci] <String>]
+ [[-comments] <String>] [[-comments_and_work_notes] <String>] [[-delivery_plan] <String>]
+ [[-delivery_task] <String>] [[-description] <String>] [[-due_date] <String>] [[-expected_start] <String>]
+ [[-follow_up] <String>] [[-group_list] <String>] [[-impact] <String>] [[-made_sla] <Boolean>]
+ [[-opened_at] <String>] [[-opened_by] <String>] [[-parent] <String>] [[-priority] <String>]
+ [[-service_offering] <String>] [[-short_description] <String>] [[-sla_due] <String>] [[-state] <String>]
+ [[-urgency] <String>] [[-user_input] <String>] [[-watch_list] <String>] [[-work_end] <String>]
+ [[-work_notes] <String>] [[-work_notes_list] <String>] [[-work_start] <String>]
+ [-ProgressAction <ActionPreference>] [-WhatIf] [-Confirm] [-Properties <Hashtable>] [-InputDisplayValue]
+ [-PassThru] [-AsBatchRequest] [<CommonParameters>]
+```
+
+## DESCRIPTION
+Creates a record in the sc_task table
+
+## EXAMPLES
+
+### EXAMPLE 1
+```powershell
+"="<value>"} -PassThru
+Creates a single record in sc_task and returns the new record with SysID
+```
+
+## PARAMETERS
+
+### -request_item
+Value for the 'request_item' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -active
+Value for the 'active' field.
+
+```yaml
+Type: System.Boolean
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 2
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -activity_due
+Value for the 'activity_due' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -additional_assignee_list
+Value for the 'additional_assignee_list' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -approval
+Value for the 'approval' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 5
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -approval_set
+Value for the 'approval_set' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 6
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -assigned_to
+Value for the 'assigned_to' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 7
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -assignment_group
+Value for the 'assignment_group' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 8
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -business_service
+Value for the 'business_service' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases: service
+
+Required: False
+Position: 9
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -cmdb_ci
+Value for the 'cmdb_ci' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases: configuration_item
+
+Required: False
+Position: 10
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -comments
+Value for the 'comments' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases: additional_comments
+
+Required: False
+Position: 11
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -comments_and_work_notes
+Value for the 'comments_and_work_notes' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 12
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -delivery_plan
+Value for the 'delivery_plan' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 13
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -delivery_task
+Value for the 'delivery_task' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 14
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -description
+Value for the 'description' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 15
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -due_date
+Value for the 'due_date' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 16
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -expected_start
+Value for the 'expected_start' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 17
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -follow_up
+Value for the 'follow_up' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 18
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -group_list
+Value for the 'group_list' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 19
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -impact
+Value for the 'impact' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 20
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -made_sla
+Value for the 'made_sla' field.
+
+```yaml
+Type: System.Boolean
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 21
+Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -opened_at
+Value for the 'opened_at' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases: opened
+
+Required: False
+Position: 22
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -opened_by
+Value for the 'opened_by' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 23
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -parent
+Value for the 'parent' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 24
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -priority
+Value for the 'priority' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 25
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -service_offering
+Value for the 'service_offering' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 26
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -short_description
+Value for the 'short_description' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 27
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -sla_due
+Value for the 'sla_due' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 28
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -state
+Value for the 'state' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 29
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -urgency
+Value for the 'urgency' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 30
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -user_input
+Value for the 'user_input' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 31
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -watch_list
+Value for the 'watch_list' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 32
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -work_end
+Value for the 'work_end' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases: actual_end
+
+Required: False
+Position: 33
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -work_notes
+Value for the 'work_notes' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 34
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -work_notes_list
+Value for the 'work_notes_list' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 35
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -work_start
+Value for the 'work_start' field.
+
+```yaml
+Type: System.String
+Parameter Sets: (All)
+Aliases: actual_start
+
+Required: False
+Position: 36
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -AsBatchRequest
+Returns the request for Invoke-SNOWBatch instead of making the call
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -InputDisplayValue
+This flag is required when setting encrypted fields (e.g user_password)
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PassThru
+Returns the created record
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ProgressAction
+Determines how PowerShell responds to progress updates (common parameter).
+
+```yaml
+Type: System.Management.Automation.ActionPreference
+Parameter Sets: (All)
+Aliases: proga
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Properties
+Keys must exactly match the names in the snow table. Not the display values in the web front end. Case sensitive.
+
+```yaml
+Type: System.Collections.Hashtable
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+PSCustomObject. The full table record/s (-PassThru only).
+## NOTES
+Uses New-SNOWObject as a template function.
+
+## RELATED LINKS
+
+[New-SNOWSCTask](New-SNOWSCTask)
+
+[https://docs.servicenow.com/csh?topicname=c_TableAPI.html&version=latest](https://docs.servicenow.com/csh?topicname=c_TableAPI.html&version=latest)

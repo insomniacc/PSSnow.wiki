@@ -1,1 +1,93 @@
-Welcome to the PSSnow wiki!
+![PSSnow - PowerShell module for the ServiceNow APIs](https://raw.githubusercontent.com/insomniacc/PSSnow/main/docs/PSSnowBanner.png)
+
+[![CI](https://github.com/insomniacc/PSSnow/actions/workflows/ci.yml/badge.svg)](https://github.com/insomniacc/PSSnow/actions/workflows/ci.yml)
+[![PSSnow](https://img.shields.io/powershellgallery/v/PSSnow.svg?style=flat-square&label=Powershell%20Gallery)](https://www.powershellgallery.com/packages/PSSnow/)
+![powershell gallery](https://img.shields.io/powershellgallery/dt/PSSnow)
+[![License](https://img.shields.io/badge/license-GPL&ndash;3.0-blue.svg)](https://github.com/insomniacc/PSSnow/blob/main/LICENSE) 
+<img src="https://img.shields.io/badge/supports ps-5.1-blue.svg"></img>
+<img src="https://img.shields.io/badge/supports ps-core-blue.svg"></img>
+<a href="https://www.buymeacoffee.com/insomniacc"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" height="20px"></a>
+ 
+## Summary
+A powershell module for interacting with the various ServiceNow REST API's.  
+
+This module has a framework built around the Table API allowing it to support any Service-Now instance.  
+Focusing on the Table API initially for CRUD operations, this module also supports batch, attachment, import, service catalog, CMDB, identification and reconciliation, change management, CI/CD (including update sets), user role inheritance, email, knowledge and aggregate API's.  
+I've built this in my spare time, if you do find it useful I would greatly appreciate any [feedback](https://github.com/insomniacc/PSSnow/issues/new/choose) or [support](https://www.buymeacoffee.com/insomniacc).
+
+<details>
+<summary>A bit more...</summary>
+This is the first public module I've released so please go easy 😀.<br>
+As always, ensure you understand any scripts before you run them and make sure to do your own testing. <br>
+If you do find any bugs, it's still early days, so please help me improve and log an issue.  <br>
+<br>
+I've worked for a few large orgs with vastly different implementations of Service-Now, some more out of the box, others heavily modified. Finding a suitable 'one size fits all' module was quite hard and I ended up building from scratch or improving existing modules in each case. Either way it was very time consuming. Some of the gallery modules out there I found either 1. very lacking in functionality or 2. locked behind a paywall. This repo is hopefully my solution to fill the gap.
+</details>
+
+11/12/26 Update: Sorry to all those who found this module useful,  I released it and well, life got busy, I got a new job that didnt use servicenow, and it went stale, I didnt really have the personal time to keep this updated like I thought I would.  
+Over time I came back to this and more recently started using it in my current job, and realised it had issues - likley as the API has changed over the years since this was released.  
+Adopting Claudes help - but also trying to keep certain standards, I've brought this back up to scratch, given it wayyy more coverage of the API, performed full end to end testing on a live instance, there's lots more commandlets, better error handling and error message feedback, and issues that previously existed are now gone. As always, I appreciate any feedback, if you find issues, log them and let me know, and I'll try to address them wherever possible.
+
+## Key Features
+
+- Handles rate limited requests, and retries transient failures
+- Supports OAuth client credentials (recommended), with automatic token renewal. See [Authentication](Authentication)
+- Supports any instance URL, including custom domains
+- Errors include the message returned by ServiceNow
+- Supports using proxies
+- Auto paginated calls
+- Provides generic 'template' functions to interact with all tables
+- Provides table specific functions with auto-complete
+- Batching calls is as easy as wrapping your existing code with a scriptblock
+- Attachments can be passed through without the need to interact with the filesystem
+- Service Catalog requests and incidents can be automated
+- Deployments (applications, plugins, update sets, ATF test suites and instance scans) can be automated from CI/CD pipelines
+- Filters/Queries can be copied directly from ServiceNow and used in table GET commands
+- Dot walking across tables is possible
+- Get the variables for a specified RITM  
+(values for all fields logged in a request form)
+
+Currently supports following APIs:
+ - Table
+ - Batch
+ - Import
+ - Attachment
+ - Aggregate
+ - ServiceCatalog
+ - CMDB Instance & CMDB Meta
+ - Identification and Reconciliation
+ - Change Management
+ - Email
+ - Knowledge Management
+ - CI/CD & CI/CD Update Set
+ - User Role Inheritance
+
+## Installation
+```powershell
+Install-Module -Name PSSnow -Repository PSGallery -Force
+```
+## Quick start
+```powershell
+#OAuth client credentials is the recommended way to authenticate, see the user guide for setting up the instance
+Set-SNOWAuth -Instance "InstanceName" -ClientID $ClientID -ClientSecret (Read-Host -Prompt "Client secret" -AsSecureString)
+Get-SNOWIncident -active $true -Limit 5
+```
+
+## Usage
+- [User Guide](https://github.com/insomniacc/PSSnow/wiki) (generated from [docs/UserGuide.MD](Authentication))
+- [Command reference](https://github.com/insomniacc/PSSnow/wiki/Commands) (generated from [docs/functions](Commands))
+- [Function builder](https://github.com/insomniacc/PSSnow/blob/main/docs/functionBuilder.MD)
+
+## Reporting Issues and Feedback
+- [File a bug report](https://github.com/insomniacc/PSSnow/issues/new?assignees=&labels=bug&template=bug_report.md)
+- [Raise a feature request](https://github.com/insomniacc/PSSnow/issues/new?assignees=&labels=enhancement&template=feature_request.md)
+- [Something else](https://github.com/insomniacc/PSSnow/issues/new/choose)
+
+## Contributing
+- [Contributing](https://github.com/insomniacc/PSSnow/blob/main/CONTRIBUTING.md)
+
+## Changelog
+- [Changelog](https://github.com/insomniacc/PSSnow/blob/main/CHANGELOG.md)
+
+## Roadmap
+- [Milestones](https://github.com/insomniacc/PSSnow/milestones)
