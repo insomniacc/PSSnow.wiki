@@ -27,4 +27,28 @@ Multi-row variable sets can be included with `-IncludeMultiRow`, each is returne
 
 Variable names are not unique across variable sets, if a name is repeated the duplicates are returned with a suffix (e.g `requested_for_2`).
 
+A multi-row variable set is set by its internal name, `-Value` takes all of its rows and replaces the existing rows. Rows can be hashtables, the row objects returned by `-IncludeMultiRow` or a JSON array:
+
+```powershell
+#Change one row, keeping the others
+$Rows = (Get-SNOWRITMVariableSet -number RITM0010001 -IncludeMultiRow).server_list
+$Rows[0].ip = "10.0.0.5"
+Set-SNOWRITMVariable -Number RITM0010001 -Name "server_list" -Value $Rows
+
+#Replace all rows
+Set-SNOWRITMVariable -Number RITM0010001 -Name "server_list" -Value @(
+    @{ server = "lnx01"; ip = "10.0.0.1" }
+    @{ server = "lnx02"; ip = "10.0.0.2" }
+)
+Set-SNOWRITMVariable -Number RITM0010001 -Name "server_list" -Value '[{"server":"lnx01","ip":"10.0.0.1"}]'
+
+#Remove all rows
+Set-SNOWRITMVariable -Number RITM0010001 -Name "server_list" -Value @()
+```
+
+- The columns of a multi-row variable set cannot be set on their own (e.g `-Name ip`), this writes an error. Set the whole variable set instead.
+- Columns left out of a row are saved as empty. A column name that is not in the variable set writes an error and nothing is changed.
+- The new rows are added before the existing rows are removed, so if adding a row fails the existing rows are kept.
+- Values are saved as text, as the catalog saves them: reference columns take a sys_id, checkboxes take `true` or `false`.
+
 Please see function get-help examples for more.

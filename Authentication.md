@@ -85,7 +85,7 @@ Give the integration user only the roles for the APIs it uses. These were confir
 Some operations need `admin` (or a custom ACL) on a default instance, even with the roles above:
 - Deleting incidents and change tasks (`Remove-SNOWObject`, `Remove-SNOWChangeTask`) and changes through the Change Management API (`Remove-SNOWChange`)
 - Creating generic `task` records (`New-SNOWTask`) and creating `sc_request`, `sc_req_item` and `sc_task` records directly with the Table API (order through the Service Catalog API instead)
-- Updating RITM variables (`Set-SNOWRITMVariable`, the `sc_item_option` table) and replacing a user photo (`Set-SNOWUserPhoto` deletes the existing photo)
+- Updating RITM variables (`Set-SNOWRITMVariable`, the `sc_item_option` table, and `sc_multi_row_question_answer` for multi-row variable sets) and replacing a user photo (`Set-SNOWUserPhoto` deletes the existing photo)
 - Sending email with `Send-SNOWEmail` (the `email_api_send` role alone was not enough on Zurich/Brazil)
 - Creating update sets (`New-SNOWCICDUpdateSet`), and `Get-SNOWSCDeliveryAddress`
 

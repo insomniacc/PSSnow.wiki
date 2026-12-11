@@ -27,6 +27,7 @@
 - [Get-SNOWUser](Get-SNOWUser): Retrieves a sys_user record from SNOW
 - [Get-SNOWUserGroup](Get-SNOWUserGroup): Retrieves a sys_user_group record from SNOW
 - [Get-SNOWUserGroupMember](Get-SNOWUserGroupMember): Retrieves a sys_user_grmember record from SNOW
+- [New-SNOWApprover](New-SNOWApprover): Creates a sysapproval_approver record in SNOW
 - [New-SNOWChangeRequest](New-SNOWChangeRequest): Creates a change_request record in SNOW
 - [New-SNOWChangeTask](New-SNOWChangeTask): Creates a change_task record in SNOW
 - [New-SNOWCMDBCI](New-SNOWCMDBCI): Creates a cmdb_ci record in SNOW
@@ -42,6 +43,7 @@
 - [New-SNOWUser](New-SNOWUser): Creates a sys_user record in SNOW
 - [New-SNOWUserGroup](New-SNOWUserGroup): Creates a sys_user_group record in SNOW
 - [New-SNOWUserGroupMember](New-SNOWUserGroupMember): Creates a sys_user_grmember record in SNOW
+- [Remove-SNOWApprover](Remove-SNOWApprover): Removes a sysapproval_approver record in SNOW
 - [Remove-SNOWChangeTask](Remove-SNOWChangeTask): Removes a change_task record in SNOW
 - [Remove-SNOWDepartment](Remove-SNOWDepartment): Removes a cmn_department record in SNOW
 - [Remove-SNOWLocation](Remove-SNOWLocation): Removes a cmn_location record in SNOW

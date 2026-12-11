@@ -4,6 +4,7 @@
 - [Authentication](Authentication)
 - [Table API](Table-API)
 - [RITM Variables](RITM-Variables)
+- [Approvals](Approvals)
 - [Attachment API](Attachment-API)
 - [Batch API](Batch-API)
 - [Import API](Import-API)

@@ -94,7 +94,9 @@ The page size can be changed for the session with `Set-SNOWPagination`:
 Set-SNOWPagination -Limit 2000
 ```
 
-ServiceNow applies `sysparm_limit` before it removes the records the user cannot read (ACLs), so a single page can hold fewer records than requested. Paginated reads carry on until the end of the results (or the `-Limit`), so this only shows when `-Limit` is within the page size: e.g `-Limit 120` can return 119 records. The Aggregate API (`Get-SNOWStatistic -Count`) counts records the user cannot read as well.
+ServiceNow applies `sysparm_limit` before it removes the records the user cannot read (ACLs), so a page can hold fewer records than requested. Get commands carry on requesting pages until the `-Limit` is reached or there are no more records, so `-Limit 120` returns 120 records when there are at least 120 the user can read. The Aggregate API (`Get-SNOWStatistic -Count`) counts records the user cannot read as well.
+
+A very large page can be cut short by the instance, leaving a response that cannot be read as JSON. When that happens the page is requested again at half the size (down to 100 records) with a warning; if you see the warning, lower the page size with `Set-SNOWPagination`.
 
 ### Combining queries and parameters
 Field parameters on table specific commands (e.g `-active`, `-state`) can be combined with `-Query`. They are sent as name-value pairs alongside the encoded query, so display values work (e.g `-state Closed`, where an encoded query needs the stored value `state=7`):
